@@ -20,3 +20,8 @@ updates:
         patterns:
           - "@angular/*"
           - "@angular-devkit/*"
+    ignore:
+      # @angular/compiler-cli's peer range pins TypeScript to 6.0.x (>=6.0 <6.1).
+      # Remove once Angular supports a newer TypeScript.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
