@@ -32,7 +32,7 @@
     "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^22.3.2",
     "@types/geojson": "^7946.0.16",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "typescript": "~6.0.2",
     "vitest": "^5.1.2"
   }
